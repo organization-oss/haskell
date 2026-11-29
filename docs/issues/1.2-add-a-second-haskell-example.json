@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Add a second haskell example",
+  "context": "One example is not enough to prove the layout.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add a small example under examples/.",
+    "expected_outcome": "A consumer can copy a second pattern.",
+    "acceptance_criteria": [
+      "The example builds",
+      "The example is referenced from docs"
+    ]
+  },
+  "attempts": []
+}

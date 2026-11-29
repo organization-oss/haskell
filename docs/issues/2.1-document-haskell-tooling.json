@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Document haskell tooling",
+  "context": "Consumers need to know which compiler or runtime version is expected.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Review docs/usage.md.",
+    "expected_outcome": "The toolchain contract is explicit.",
+    "acceptance_criteria": [
+      "The required version is documented",
+      "The CI installation step is documented"
+    ]
+  },
+  "attempts": []
+}

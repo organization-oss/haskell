@@ -1,0 +1,18 @@
+{
+  "rank": "1.1",
+  "title": "Freeze the haskell reference surface",
+  "context": "The haskell package should expose one stable, documented surface.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Review the files under src/.",
+    "expected_outcome": "The haskell reference is explicit and tested.",
+    "acceptance_criteria": [
+      "The public surface is documented",
+      "CI covers the reference"
+    ]
+  },
+  "attempts": []
+}
